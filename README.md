@@ -43,3 +43,7 @@ One is not needed: `logs.ingest` is a single HTTPS call inside `src/main/java/ex
 
 **Can I drop this into an existing project?**  
 That is the intent: `src/main/java/example/InfraiLogs.java` plus ordinary functions around `logs.ingest`. Copy it in and keep your own error handling.
+
+## Further reading
+
+- [Healthtech Error Tracking: Poll Critical Alerts Across API Trust Boundaries](docs/healthtech-error-tracking-poll-critical-alerts-ac-lnk7l4.md)
