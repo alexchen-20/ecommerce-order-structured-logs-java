@@ -46,4 +46,5 @@ That is the intent: `src/main/java/example/InfraiLogs.java` plus ordinary functi
 
 ## Further reading
 
+- [Cron Exception Tracking API: 3 Attribution Boundaries for Backend Agent Workers](docs/cron-exception-tracking-api-3-attribution-boundar-1bn6bj.md)
 - [Healthtech Error Tracking: Poll Critical Alerts Across API Trust Boundaries](docs/healthtech-error-tracking-poll-critical-alerts-ac-lnk7l4.md)
